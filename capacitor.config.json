@@ -1,0 +1,9 @@
+{
+  "appId": "com.eye.horrorgame",
+  "appName": "EYE",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#000000",
+    "allowMixedContent": true
+  }
+}
